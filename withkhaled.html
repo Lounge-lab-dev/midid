@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Midadak — With Khaled</title>
+<link rel="icon" type="image/png" href="IMG/مدادك.png">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script>if(localStorage.getItem('midadak-theme')==='light')document.documentElement.style.background='#fffdf5'</script>
+<script src="theme.js"></script>
+<script src="transitions.js"></script>
+<link rel="stylesheet" href="midadak.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<link rel="stylesheet" href="shay3esh.css">
+</head>
+<body>
+
+<nav class="top-nav">
+  <div class="top-nav-left">
+    <a class="top-nav-logo" href="index.html"><img src="IMG/logo.png" alt="Midadak"></a>
+    <div class="top-nav-sep"></div>
+    <button class="back-btn" onclick="window.location.href='index.html'">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="17" y1="7" x2="7" y2="17"/><polyline points="17 17 7 17 7 7"/></svg>
+      Back
+    </button>
+    <span class="back-breadcrumb">Projects <span>/ With Khaled</span></span>
+  </div>
+  <div class="top-nav-right">
+    <a class="nav-pill-btn" href="index.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>Main</span>
+    </a>
+    <a class="nav-pill-btn active" href="index.html#projects">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+      <span>Projects</span>
+    </a>
+    <a class="nav-pill-btn" href="auth.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+    </a>
+    <button class="theme-pill-btn" id="themeBtn"><i class="fa-solid fa-sun theme-icon"></i></button>
+  </div>
+</nav>
+
+<main class="project-page" id="projectPage">
+
+  <section class="proj-hero">
+    <div class="proj-hero-bg">
+      <img src="IMG/withkahled_4.png" alt="With Khaled" class="proj-hero-img" id="heroImg" onerror="this.style.display='none'">
+    </div>
+    <div class="proj-hero-overlay"></div>
+    <div class="proj-hero-content">
+      <div class="proj-hero-left">
+        <div class="proj-eyebrow" id="eyebrow">Logo · Visual Identity</div>
+        <h1 class="proj-title" id="projTitle">With<br>Khaled</h1>
+      </div>
+      <div class="proj-hero-meta" id="projMeta">
+        <span class="proj-tag">Logo</span>
+        <span class="proj-num">02 / 06</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="proj-info-strip">
+    <div class="proj-info-item" id="info1"><div class="proj-info-label">Client</div><div class="proj-info-value">With Khaled</div></div>
+    <div class="proj-info-item" id="info2"><div class="proj-info-label">Category</div><div class="proj-info-value">Logo Design</div></div>
+    <div class="proj-info-item" id="info3"><div class="proj-info-label">Year</div><div class="proj-info-value">2024</div></div>
+    <div class="proj-info-item" id="info4"><div class="proj-info-label">Services</div><div class="proj-info-value">Logo · Identity · Brand</div></div>
+  </div>
+
+  <div class="proj-body">
+    <div class="proj-main">
+      <p class="proj-desc" id="projDesc">A refined logo identity crafted for With Khaled — balancing legibility with character to create a mark that feels both timeless and unmistakably personal.</p>
+      <p class="proj-body-text" id="projText1">The brief was clear: a logo that carried personality without shouting. Working closely with the client, we explored letterforms, negative space, and proportion until every element felt earned. The result is a mark built to last.</p>
+      <div class="proj-divider" id="projDivider"></div>
+      <p class="proj-body-text" id="projText2">Color, weight, and spacing were treated as a system — not afterthoughts. The primary mark works in monochrome, reverse, and at any scale, ensuring flexibility across all brand touchpoints.</p>
+      <p class="proj-body-text" id="projText3">From business cards to digital headers, every application was considered from the start. The identity is both simple enough to be instantly readable and crafted enough to reward a closer look.</p>
+    </div>
+    <aside class="proj-sidebar" id="projSidebar">
+      <div class="proj-sidebar-block">
+        <div class="proj-sidebar-heading">Disciplines</div>
+        <div class="proj-sidebar-tag-list"><span class="proj-tag-pill">Logo Design</span><span class="proj-tag-pill">Identity</span><span class="proj-tag-pill">Typography</span><span class="proj-tag-pill">Brand Strategy</span></div>
+      </div>
+      <div class="proj-sidebar-block">
+        <div class="proj-sidebar-heading">Tools</div>
+        <div class="proj-sidebar-tag-list"><span class="proj-tag-pill">Illustrator</span><span class="proj-tag-pill">Figma</span><span class="proj-tag-pill">Adobe CC</span></div>
+      </div>
+      <a href="index.html#contact" class="proj-cta-btn">
+        Start a Project
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+      </a>
+    </aside>
+  </div>
+
+  <section class="proj-gallery">
+    <div class="proj-gallery-heading" id="galleryHeading">
+      <div>
+        <div class="proj-gallery-eyebrow">Visual System</div>
+        <div class="proj-gallery-title">Gallery</div>
+      </div>
+    </div>
+    <div class="proj-gallery-grid">
+      <div class="gallery-item" id="gi1" data-src="IMG/withkahled_4.png">
+        <img src="IMG/withkahled_4.png" alt="Main Visual" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+        <div class="img-placeholder" style="display:none;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg><div class="img-placeholder-label">Image 01 — Main Visual</div></div>
+        <div class="gallery-item-overlay"><div class="gallery-expand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></div></div>
+      </div>
+      <div class="gallery-item" id="gi2" data-src="IMG/withKhaled_1.jpg">
+        <img src="IMG/withKhaled_1.jpg" alt="Detail 02" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+        <div class="img-placeholder" style="display:none;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg><div class="img-placeholder-label">Image 02 — Detail 02</div></div>
+        <div class="gallery-item-overlay"><div class="gallery-expand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></div></div>
+      </div>
+      <div class="gallery-item" id="gi3" data-src="IMG/withKhaled_2.jpg">
+        <img src="IMG/withKhaled_2.jpg" alt="Detail 03" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+        <div class="img-placeholder" style="display:none;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg><div class="img-placeholder-label">Image 03 — Detail 03</div></div>
+        <div class="gallery-item-overlay"><div class="gallery-expand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></div></div>
+      </div>
+      <div class="gallery-item" id="gi4" data-src="IMG/withKhaled_3.jpg">
+        <img src="IMG/withKhaled_3.jpg" alt="Detail 04" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+        <div class="img-placeholder" style="display:none;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg><div class="img-placeholder-label">Image 04 — Detail 04</div></div>
+        <div class="gallery-item-overlay"><div class="gallery-expand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="proj-process" id="projProcess">
+    <div class="proj-process-inner">
+      <div class="proc-header" id="procHeader">
+        <div class="proc-eyebrow">Behind the Work</div>
+        <div class="proc-title">Process</div>
+      </div>
+      <div class="proc-steps">
+        <div class="proc-step" id="ps1">
+          <div class="proc-step-num">01</div>
+          <div class="proc-step-content">
+            <div class="proc-step-label">Discovery</div>
+            <p class="proc-step-text">Brand audit, competitor mapping, and client workshops to uncover the core values and audience the mark needs to serve.</p>
+          </div>
+        </div>
+        <div class="proc-step" id="ps2">
+          <div class="proc-step-num">02</div>
+          <div class="proc-step-content">
+            <div class="proc-step-label">Concept Exploration</div>
+            <p class="proc-step-text">Over 30 distinct logo directions explored across geometric, typographic, and illustrative approaches before narrowing to three strong candidates.</p>
+          </div>
+        </div>
+        <div class="proc-step" id="ps3">
+          <div class="proc-step-num">03</div>
+          <div class="proc-step-content">
+            <div class="proc-step-label">Refinement</div>
+            <p class="proc-step-text">Pixel-perfect vector execution with optical adjustments to kerning, weight, and proportion. Every curve was reviewed at both micro and macro scale.</p>
+          </div>
+        </div>
+        <div class="proc-step" id="ps4">
+          <div class="proc-step-num">04</div>
+          <div class="proc-step-content">
+            <div class="proc-step-label">System & Delivery</div>
+            <p class="proc-step-text">Complete brand kit: primary and secondary marks, color palette, usage guidelines, and production-ready files across all standard formats.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="proj-marquee-wrap" id="projMarquee">
+    <div class="proj-marquee-track">
+      <span>With Khaled</span><span class="marquee-dot">✦</span>
+      <span>Logo</span><span class="marquee-dot">✦</span>
+      <span>Identity</span><span class="marquee-dot">✦</span>
+      <span>Typography</span><span class="marquee-dot">✦</span>
+      <span>Visual System</span><span class="marquee-dot">✦</span>
+      <span>Brand Design</span><span class="marquee-dot">✦</span>
+      <span>With Khaled</span><span class="marquee-dot">✦</span>
+      <span>Logo</span><span class="marquee-dot">✦</span>
+      <span>Identity</span><span class="marquee-dot">✦</span>
+      <span>Typography</span><span class="marquee-dot">✦</span>
+      <span>Visual System</span><span class="marquee-dot">✦</span>
+      <span>Brand Design</span><span class="marquee-dot">✦</span>
+      <span>With Khaled</span><span class="marquee-dot">✦</span>
+      <span>Logo</span><span class="marquee-dot">✦</span>
+      <span>Identity</span><span class="marquee-dot">✦</span>
+      <span>Typography</span><span class="marquee-dot">✦</span>
+      <span>Visual System</span><span class="marquee-dot">✦</span>
+      <span>Brand Design</span><span class="marquee-dot">✦</span>
+    </div>
+  </div>
+
+  <section class="proj-stats" id="projStats">
+
+    <div class="stat-item" id="stat1">
+      <div class="stat-num" data-target="30">0</div>
+      <div class="stat-plus">+</div>
+      <div class="stat-label">Logo Concepts</div>
+    </div>
+<div class="stat-divider"></div>
+    <div class="stat-item" id="stat2">
+      <div class="stat-num" data-target="3">0</div>
+      
+      <div class="stat-label">Final Directions</div>
+    </div>
+<div class="stat-divider"></div>
+    <div class="stat-item" id="stat3">
+      <div class="stat-num" data-target="5">0</div>
+      
+      <div class="stat-label">Deliverable Formats</div>
+    </div>
+<div class="stat-divider"></div>
+    <div class="stat-item" id="stat4">
+      <div class="stat-num" data-target="2">0</div>
+      
+      <div class="stat-label">Months Production</div>
+    </div>
+  </section>
+
+  <section class="proj-quote" id="projQuote">
+    <div class="proj-quote-inner">
+      <div class="quote-mark">"</div>
+      <blockquote class="quote-text">A logo isn't just a symbol — it's the first sentence of every brand story.</blockquote>
+      <div class="quote-attr">— Midadak Studio, Creative Direction</div>
+    </div>
+  </section>
+
+  <section class="proj-palette" id="projPalette">
+    <div class="palette-header">
+      <div class="palette-eyebrow">Visual Language</div>
+      <div class="palette-title">Brand Palette</div>
+    </div>
+    <div class="palette-swatches">
+      <div class="swatch-item" id="sw1" style="--sw-color:#0D1B2A">
+        <div class="swatch-block"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Deep Navy</div>
+          <div class="swatch-hex">#0D1B2A</div>
+        </div>
+      </div>
+      <div class="swatch-item" id="sw2" style="--sw-color:#1B3A5C">
+        <div class="swatch-block"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Midnight Blue</div>
+          <div class="swatch-hex">#1B3A5C</div>
+        </div>
+      </div>
+      <div class="swatch-item" id="sw3" style="--sw-color:#4A8FA8">
+        <div class="swatch-block"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Steel Teal</div>
+          <div class="swatch-hex">#4A8FA8</div>
+        </div>
+      </div>
+      <div class="swatch-item" id="sw4" style="--sw-color:#C8DCE8">
+        <div class="swatch-block"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Pale Mist</div>
+          <div class="swatch-hex">#C8DCE8</div>
+        </div>
+      </div>
+      <div class="swatch-item" id="sw5" style="--sw-color:#F0F4F8">
+        <div class="swatch-block"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Cloud White</div>
+          <div class="swatch-hex">#F0F4F8</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <a class="proj-next" href="snakeset.html" id="projNext">
+    <div>
+      <div class="proj-next-label">Next Project</div>
+      <div class="proj-next-name">Snake Set</div>
+    </div>
+    <div class="proj-next-arrow">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+    </div>
+  </a>
+
+</main>
+
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-topbar">
+    <div class="lightbox-counter"><span id="lbCurrent">1</span> / <span id="lbTotal">4</span></div>
+    <button class="lightbox-close" id="lightboxClose">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="lightbox-stage">
+    <button class="lightbox-arrow prev" id="lbPrev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg></button>
+    <img src="" alt="" class="lightbox-img" id="lightboxImg">
+    <button class="lightbox-arrow next" id="lbNext"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+  </div>
+  <div class="lightbox-thumbs" id="lightboxThumbs"></div>
+</div>
+
+<script>
+// ─── GSAP ENTRANCE ───
+window.addEventListener('load', () => {
+  const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+  tl
+    .to('#eyebrow',  { opacity: 1, y: 0, duration: 0.7, delay: 0.2 })
+    .to('#projTitle',{ opacity: 1, y: 0, duration: 0.8 }, '-=0.4')
+    .to('#projMeta', { opacity: 1, y: 0, duration: 0.6 }, '-=0.5')
+    .to(['#info1','#info2','#info3','#info4'], { opacity: 1, y: 0, duration: 0.5, stagger: 0.08 }, '-=0.3');
+});
+
+// ─── SCROLL REVEALS ───
+function revealOnScroll() {
+  const reveals = [
+    { el: '#galleryHeading', threshold: 0.3 },
+    { el: '#gi1', threshold: 0.2 }, { el: '#gi2', threshold: 0.2 }, { el: '#gi3', threshold: 0.2 }, { el: '#gi4', threshold: 0.2 },
+    { el: '#projNext', threshold: 0.3 },
+  ];
+  reveals.forEach(({ el, threshold }) => {
+    const node = document.querySelector(el);
+    if (!node) return;
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { gsap.to(node, { opacity: 1, y: 0, x: 0, duration: 0.7, ease: 'power3.out' }); obs.disconnect(); }
+      });
+    }, { threshold });
+    obs.observe(node);
+  });
+  const galleryItems = document.querySelectorAll('.gallery-item');
+  const galObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const idx = Array.from(galleryItems).indexOf(e.target);
+        gsap.to(e.target, { opacity: 1, y: 0, duration: 0.6, delay: idx * 0.08, ease: 'power3.out' });
+        galObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  galleryItems.forEach(gi => galObs.observe(gi));
+}
+revealOnScroll();
+
+// ─── LINE-BY-LINE REVEAL ───
+(function () {
+  const scrollEl = document.querySelector('.project-page');
+  function splitIntoLines(el) {
+    const text = el.innerText.trim();
+    const words = text.split(/\s+/);
+    el.innerHTML = words.map(w => `<span class="word-probe" style="display:inline;">${w} </span>`).join('');
+    const spans = el.querySelectorAll('.word-probe');
+    const lines = [];
+    let currentLine = [], lastTop = null;
+    spans.forEach(span => {
+      const top = span.getBoundingClientRect().top;
+      if (lastTop === null) lastTop = top;
+      if (Math.abs(top - lastTop) > 4) { lines.push(currentLine); currentLine = []; lastTop = top; }
+      currentLine.push(span.innerText.trimEnd());
+    });
+    if (currentLine.length) lines.push(currentLine);
+    el.innerHTML = lines.map(lw => `<span class="line-wrap" style="display:block;overflow:hidden;"><span class="line-inner" style="display:block;">${lw.join(' ')}</span></span>`).join('');
+    return el.querySelectorAll('.line-inner');
+  }
+  const textIds = ['projDesc','projText1','projText2','projText3'];
+  const allLineGroups = [];
+  textIds.forEach(id => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.style.opacity = '1'; el.style.transform = 'none';
+    const lines = splitIntoLines(el);
+    lines.forEach(line => gsap.set(line, { y: '110%', opacity: 0 }));
+    allLineGroups.push({ lines, el, visible: false });
+  });
+  const blockItems = [
+    { id: 'projDivider', fromY: 0, fromX: 0,  dur: 0.45 },
+    { id: 'projSidebar', fromY: 0, fromX: 24, dur: 0.70 },
+  ];
+  blockItems.forEach(({ id, fromY, fromX }) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    gsap.set(el, { opacity: 0, y: fromY, x: fromX });
+    el._revealVisible = false;
+  });
+  const textObs = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      const group = allLineGroups.find(g => g.el === entry.target);
+      if (!group) return;
+      if (entry.isIntersecting && !group.visible) {
+        group.lines.forEach((line, i) => gsap.to(line, { y: '0%', opacity: 1, duration: 0.55, delay: i * 0.055, ease: 'power3.out' }));
+        group.visible = true;
+      } else if (!entry.isIntersecting && group.visible) {
+        if (entry.boundingClientRect.top > 0) {
+          group.lines.forEach((line, i) => gsap.to(line, { y: '110%', opacity: 0, duration: 0.3, delay: i * 0.03, ease: 'power2.in' }));
+          group.visible = false;
+        }
+      }
+    });
+  }, { root: scrollEl, threshold: 0.1 });
+  allLineGroups.forEach(({ el }) => textObs.observe(el));
+  const blockObs = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      const item = blockItems.find(i => i.id === entry.target.id);
+      if (!item) return;
+      const el = entry.target;
+      if (entry.isIntersecting && !el._revealVisible) {
+        gsap.to(el, { opacity: 1, y: 0, x: 0, duration: item.dur, ease: 'power3.out' });
+        el._revealVisible = true;
+      } else if (!entry.isIntersecting && el._revealVisible) {
+        if (entry.boundingClientRect.top > 0) {
+          gsap.to(el, { opacity: 0, y: item.fromY, x: item.fromX, duration: 0.3, ease: 'power2.in' });
+          el._revealVisible = false;
+        }
+      }
+    });
+  }, { root: scrollEl, threshold: 0.15 });
+  blockItems.forEach(({ id }) => { const el = document.getElementById(id); if (el) blockObs.observe(el); });
+})();
+
+// ─── LIGHTBOX ───
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightboxImg');
+const lightboxClose = document.getElementById('lightboxClose');
+const lbPrev = document.getElementById('lbPrev');
+const lbNext = document.getElementById('lbNext');
+const lbCurrent = document.getElementById('lbCurrent');
+const lbTotal = document.getElementById('lbTotal');
+const lbThumbs = document.getElementById('lightboxThumbs');
+const galleryItems = Array.from(document.querySelectorAll('.gallery-item'));
+const lbImages = galleryItems.map((item, i) => {
+  const img = item.querySelector('img');
+  const src = item.dataset.src || (img ? img.getAttribute('src') : null);
+  return { src, alt: img ? img.alt : `Image ${i + 1}` };
+});
+let lbIndex = 0;
+lbTotal.textContent = lbImages.length;
+lbImages.forEach((item, i) => {
+  let el;
+  if (item.src) {
+    el = document.createElement('img');
+    el.src = item.src; el.alt = item.alt; el.className = 'lightbox-thumb'; el.loading = 'lazy';
+    el.onerror = () => { const ph = document.createElement('div'); ph.className = 'lightbox-thumb-placeholder'; el.replaceWith(ph); };
+  } else {
+    el = document.createElement('div'); el.className = 'lightbox-thumb-placeholder';
+  }
+  el.addEventListener('click', () => openLightbox(i));
+  lbThumbs.appendChild(el);
+});
+function openLightbox(index) {
+  lbIndex = index;
+  const item = lbImages[index];
+  lightboxImg.style.opacity = '0';
+  if (item.src) {
+    lightboxImg.src = item.src; lightboxImg.alt = item.alt; lightboxImg.style.display = '';
+    lightboxImg.onload = () => { lightboxImg.style.opacity = '1'; };
+  }
+  lbCurrent.textContent = index + 1;
+  lbPrev.disabled = index === 0; lbNext.disabled = index === lbImages.length - 1;
+  Array.from(lbThumbs.children).forEach((th, i) => th.classList.toggle('active', i === index));
+  lbThumbs.children[index]?.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+  lightbox.classList.add('open'); document.body.style.overflow = 'hidden';
+}
+function closeLightbox() { lightbox.classList.remove('open'); document.body.style.overflow = ''; }
+lbPrev.addEventListener('click', () => { if (lbIndex > 0) openLightbox(lbIndex - 1); });
+lbNext.addEventListener('click', () => { if (lbIndex < lbImages.length - 1) openLightbox(lbIndex + 1); });
+lightboxClose.addEventListener('click', closeLightbox);
+lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+document.addEventListener('keydown', e => {
+  if (!lightbox.classList.contains('open')) return;
+  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'ArrowLeft') lbPrev.click();
+  if (e.key === 'ArrowRight') lbNext.click();
+});
+galleryItems.forEach((item, i) => item.addEventListener('click', () => openLightbox(i)));
+
+// ─── STAT COUNTER ───
+function animateCounter(el, target, duration = 1200) {
+  const start = performance.now();
+  const update = (time) => {
+    const progress = Math.min((time - start) / duration, 1);
+    const ease = 1 - Math.pow(1 - progress, 3);
+    el.textContent = Math.round(ease * target);
+    if (progress < 1) requestAnimationFrame(update);
+  };
+  requestAnimationFrame(update);
+}
+
+// ─── SECTION REVEALS ───
+[['#procHeader'],['#ps1'],['#ps2'],['#ps3'],['#ps4'],['#projQuote'],['.palette-header']].forEach(([sel]) => {
+  const node = document.querySelector(sel);
+  if (!node) return;
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { gsap.to(node, { opacity: 1, y: 0, duration: 0.7, ease: 'power3.out' }); obs.disconnect(); }
+    });
+  }, { threshold: 0.2 });
+  obs.observe(node);
+});
+const procSteps = document.querySelectorAll('.proc-step');
+const procObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const idx = Array.from(procSteps).indexOf(e.target);
+      gsap.to(e.target, { opacity: 1, y: 0, duration: 0.6, delay: idx * 0.1, ease: 'power3.out' });
+      procObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.15 });
+procSteps.forEach(s => procObs.observe(s));
+const swatches = document.querySelectorAll('.swatch-item');
+const swObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const idx = Array.from(swatches).indexOf(e.target);
+      gsap.to(e.target, { opacity: 1, y: 0, duration: 0.5, delay: idx * 0.07, ease: 'power3.out' });
+      swObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.15 });
+swatches.forEach(s => swObs.observe(s));
+const statItems = document.querySelectorAll('.stat-item');
+const statObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const idx = Array.from(statItems).indexOf(e.target);
+      gsap.to(e.target, { opacity: 1, y: 0, duration: 0.6, delay: idx * 0.1, ease: 'power3.out' });
+      const numEl = e.target.querySelector('.stat-num');
+      if (numEl) { const target = parseInt(numEl.dataset.target); setTimeout(() => animateCounter(numEl, target), idx * 100 + 200); }
+      statObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.3 });
+statItems.forEach(s => statObs.observe(s));
+document.querySelectorAll('.stat-item').forEach(item => {
+  const num = item.querySelector('.stat-num');
+  const unit = item.querySelector('.stat-plus, .stat-unit');
+  if (!num) return;
+  const row = document.createElement('div'); row.className = 'stat-num-row';
+  item.insertBefore(row, num); row.appendChild(num);
+  if (unit) row.appendChild(unit);
+});
+</script>
+</body>
+
+<script src="transitions.js"></script>
+</html>

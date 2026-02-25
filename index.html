@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Midadak</title>
+<link rel="icon" type="image/png" href="IMG/مدادك.png">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script>if(localStorage.getItem('midadak-theme')==='light')document.documentElement.style.filter='invert(1)'</script>
+<style>html.theme-light-pending{background:#fffdf5!important}</style>
+<link rel="stylesheet" href="midadak.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+<!-- LOADING SCREEN -->
+<div class="loader" id="loader">
+  <div class="loader-bottom">
+    <img class="loader-logo" src="IMG/logo.png" alt="Midadak">
+    <div class="loader-counter">0</div>
+  </div>
+  <div class="loader-line-track">
+    <div class="loader-line"></div>
+  </div>
+</div>
+
+<!-- BOTTOM DRAWER NAV -->
+<div class="nav-drawer" id="navDrawer">
+  <div class="nav-drawer-inner">
+
+    <!-- Top bar inside drawer -->
+    <div class="nav-drawer-topbar">
+      <span class="nav-drawer-label">Navigation</span>
+      <div class="nav-drawer-utils">
+        <button class="nav-overlay-btn" id="navUserBtn" title="Profile" onclick="window.location.href='auth.html'">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+          </svg>
+        </button>
+        <button class="nav-overlay-btn nav-overlay-lang" id="navLangToggle" title="Language">AR</button>
+        <button class="nav-overlay-btn nav-overlay-light" id="navThemeToggle" title="Theme">
+          <i class="fa-solid fa-sun nav-theme-icon"></i>
+        </button>
+        <button class="nav-close-btn" id="navCloseBtn" title="Close">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Nav links -->
+    <div class="nav-drawer-links">
+      <div class="nav-drawer-item" data-section="main">
+        <span class="nav-drawer-num">01</span>
+        <a class="nav-drawer-link" href="javascript:void(0)">Main</a>
+      </div>
+      <div class="nav-drawer-item" data-section="works">
+        <span class="nav-drawer-num">02</span>
+        <a class="nav-drawer-link" href="javascript:void(0)">Works</a>
+      </div>
+      <div class="nav-drawer-item" data-section="projects">
+        <span class="nav-drawer-num">03</span>
+        <a class="nav-drawer-link" href="javascript:void(0)">Projects</a>
+      </div>
+      <div class="nav-drawer-item" data-section="testimonials">
+        <span class="nav-drawer-num">04</span>
+        <a class="nav-drawer-link" href="javascript:void(0)">Testimonials</a>
+      </div>
+      <div class="nav-drawer-item" data-section="contact">
+        <span class="nav-drawer-num">05</span>
+        <a class="nav-drawer-link" href="javascript:void(0)">Contact</a>
+      </div>
+    </div>
+
+    <!-- Footer socials -->
+    <div class="nav-drawer-footer">
+      <a href="#" class="nav-overlay-social">Instagram</a>
+      <a href="#" class="nav-overlay-social">Behance</a>
+      <a href="#" class="nav-overlay-social">X / Twitter</a>
+      <a href="#" class="nav-overlay-social">LinkedIn</a>
+      <span class="nav-overlay-copy">© 2025 Midadak</span>
+    </div>
+
+  </div>
+</div>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <div class="logo-block">
+    <img src="IMG/logo.png" alt="">
+  </div>
+
+  <nav class="nav">
+    <div class="nav-item active">
+      <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      MAIN
+    </div>
+    <div class="nav-item">
+      <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+      WORKS
+    </div>
+    <div class="nav-item">
+      <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+      PROJECTS
+    </div>
+
+    <div class="hamburger-block">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <div class="sidebar-footer">
+    <button class="footer-btn" title="Profile" onclick="window.location.href='auth.html'">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+      </svg>
+    </button>
+    <button class="footer-btn lang" title="Language">AR</button>
+    <button class="footer-btn light" title="Theme">
+      <i class="fa-solid fa-sun theme-icon"></i>
+    </button>
+  </div>
+</aside>
+
+<!-- MAIN AREA -->
+<main class="main">
+  <div class="hero" id="main">
+    <div class="bg-pattern"></div>
+
+    <div class="brand">
+      <div class="brand-line-wrap">
+        <div class="brand-arabic">مدادك</div>
+      </div>
+      <div class="brand-line-wrap">
+        <div class="brand-latin">Midadak</div>
+      </div>
+    </div>
+
+    <!-- TAGLINE -->
+    <div class="hero-tagline">
+      <div class="tagline-line-wrap"><span class="tagline-word">Branding.</span></div>
+      <div class="tagline-line-wrap"><span class="tagline-word">Motion.</span></div>
+      <div class="tagline-line-wrap"><span class="tagline-word">Print.</span></div>
+      <div class="tagline-line-wrap"><span class="tagline-word">Digital.</span></div>
+    </div>
+
+    <button class="arrow-btn" title="Go">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="7" y1="17" x2="17" y2="7"/>
+        <polyline points="7 7 17 7 17 17"/>
+      </svg>
+    </button>
+  </div>
+<!-- WORKS SECTION -->
+<section class="works-section" id="works">
+
+  <div class="works-header">
+    <div class="works-header-left">
+      <div class="works-eyebrow">Selected Works</div>
+      <div class="works-title-wrap">
+        <h2 class="works-title">What We<br>Create</h2>
+      </div>
+    </div>
+    <div class="works-header-right">
+      <p class="works-desc">A curated selection of projects across branding, motion, print, and digital — each one crafted with intention.</p>
+      <a href="#" class="works-all-link">View All <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+    </div>
+  </div>
+
+  <div class="works-grid">
+
+    <div class="work-item work-item--large">
+      <div class="work-img-wrap">
+        <div class="work-img" style="background: #1a2a1a;"></div>
+        <video class="work-video" src="IMG/2.mp4" muted playsinline loop preload="auto"></video>
+        <div class="work-overlay">
+          <span class="work-num">01</span>
+          <a href="#" class="work-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        </div>
+      </div>
+      <div class="work-info">
+        <span class="work-tag">Branding</span>
+        <h3 class="work-name">Roots Studio</h3>
+      </div>
+    </div>
+
+    <div class="work-item">
+      <div class="work-img-wrap">
+        <div class="work-img" style="background: #0f1f2a;"></div>
+        <div class="work-overlay">
+          <span class="work-num">02</span>
+          <a href="#" class="work-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        </div>
+      </div>
+      <div class="work-info">
+        <span class="work-tag">Motion</span>
+        <h3 class="work-name">Lumena Reel</h3>
+      </div>
+    </div>
+
+    <div class="work-item">
+      <div class="work-img-wrap">
+        <div class="work-img" style="background: #2a1a0f;"></div>
+        <div class="work-overlay">
+          <span class="work-num">03</span>
+          <a href="#" class="work-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        </div>
+      </div>
+      <div class="work-info">
+        <span class="work-tag">Print</span>
+        <h3 class="work-name">Zahr Magazine</h3>
+      </div>
+    </div>
+
+    <div class="work-item work-item--wide">
+      <div class="work-img-wrap">
+        <div class="work-img" style="background: #1a1a2a;"></div>
+        <div class="work-overlay">
+          <span class="work-num">04</span>
+          <a href="#" class="work-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        </div>
+      </div>
+      <div class="work-info">
+        <span class="work-tag">Digital</span>
+        <h3 class="work-name">Noor Digital Platform</h3>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- PROJECTS SECTION -->
+<section class="projects-section" id="projects">
+  <div class="projects-header">
+    <div class="works-eyebrow">All Projects</div>
+    <div class="works-title-wrap">
+      <h2 class="works-title">Our Projects</h2>
+    </div>
+  </div>
+  <div class="projects-list">
+    <div class="project-row" data-img="IMG/shay3esh.png" data-color="#1a2a1a" onclick="window.location.href='shay3esh.html'" style="cursor:pointer">
+      <span class="project-num">01</span>
+      <h3 class="project-title">Shay 3esh</h3>
+      <span class="project-tag">3D</span>
+      <a href="shay3esh.html" class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+    </div>
+    <div class="project-row" data-img="IMG/withkahled_4.png" data-color="#0f1f2a" onclick="window.location.href='withkhaled.html'" style="cursor:pointer">
+      <span class="project-num">02</span>
+      <h3 class="project-title">With Khaled</h3>
+      <span class="project-tag">logo</span>
+      <a href="withkhaled.html" class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+    </div>
+    <div class="project-row" data-img="IMG/snakeset_1.jpeg" data-color="#2a1a0f" onclick="window.location.href='snakeset.html'" style="cursor:pointer">
+      <span class="project-num">03</span>
+      <h3 class="project-title">Snake set</h3>
+      <span class="project-tag">3D</span>
+      <a href="snakeset.html" class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+    </div>
+    <div class="project-row" data-img="IMG/vixa_1.jpeg" data-color="#0a1a2a" onclick="window.location.href='vixa.html'" style="cursor:pointer">
+      <span class="project-num">04</span>
+      <h3 class="project-title">Vixa</h3>
+      <span class="project-tag">Brand</span>
+      <a href="vixa.html" class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+    </div>
+    <div class="project-row" data-img="IMG/p5.jpg" data-color="#1a1a2a" onclick="window.location.href='barq.html'" style="cursor:pointer">
+      <span class="project-num">05</span>
+      <h3 class="project-title">Barq Brand System</h3>
+      <span class="project-tag">Branding</span>
+      <a href="barq.html" class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+    </div>
+    <div class="project-row" data-img="IMG/p6.jpg" data-color="#2a1a1a" onclick="window.location.href='sama.html'" style="cursor:pointer">
+      <span class="project-num">06</span>
+      <h3 class="project-title">Sama Packaging</h3>
+      <span class="project-tag">Print</span>
+      <a href="sama.html" class="project-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+    </div>
+  </div>
+
+  <!-- Floating cursor image -->
+  <div class="project-cursor-img" id="projectCursorImg">
+    <div class="project-cursor-img-inner"></div>
+  </div>
+
+</section>
+
+
+<!-- TESTIMONIALS SECTION -->
+<section class="testimonials-section" id="testimonials">
+
+  <div class="testimonials-header">
+    <div class="works-eyebrow">Kind Words</div>
+    <div class="works-title-wrap">
+      <h2 class="works-title">What Clients Say</h2>
+    </div>
+  </div>
+
+  <div class="testimonials-list">
+
+    <div class="testi-row">
+      <div class="testi-meta">
+        <span class="testi-num">01</span>
+        <div class="testi-author-block">
+          <span class="testi-name">Sara Al-Harbi</span>
+          <span class="testi-role">Founder, Roots Studio</span>
+        </div>
+        <span class="testi-tag">Branding</span>
+      </div>
+      <div class="testi-body">
+        <div class="testi-glyph">"</div>
+        <p class="testi-text">Midadak didn't just design our brand — they gave it a soul. Every detail felt considered, intentional, and completely us.</p>
+      </div>
+    </div>
+
+    <div class="testi-row testi-row--accent">
+      <div class="testi-meta">
+        <span class="testi-num">02</span>
+        <div class="testi-author-block">
+          <span class="testi-name">Khalid Mansour</span>
+          <span class="testi-role">Creative Director, Lumena</span>
+        </div>
+        <span class="testi-tag">Motion</span>
+      </div>
+      <div class="testi-body">
+        <div class="testi-glyph">"</div>
+        <p class="testi-text">The motion work they produced for our launch exceeded every expectation. Clean, bold, and exactly on brand.</p>
+      </div>
+    </div>
+
+    <div class="testi-row">
+      <div class="testi-meta">
+        <span class="testi-num">03</span>
+        <div class="testi-author-block">
+          <span class="testi-name">Noor Al-Rashid</span>
+          <span class="testi-role">Editor, Zahr Magazine</span>
+        </div>
+        <span class="testi-tag">Print</span>
+      </div>
+      <div class="testi-body">
+        <div class="testi-glyph">"</div>
+        <p class="testi-text">Working with Midadak felt effortless. They understood our vision from day one and delivered something truly special.</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section" id="contact">
+
+  <div class="contact-bg-pattern"></div>
+
+  <div class="contact-inner">
+    <div class="contact-left">
+      <div class="works-eyebrow">Get In Touch</div>
+      <div class="works-title-wrap">
+        <h2 class="contact-title">Let's Work<br>Together.</h2>
+      </div>
+      <p class="contact-desc">Have a project in mind? We'd love to hear about it. Reach out and let's create something remarkable.</p>
+    </div>
+
+    <div class="contact-right">
+      <a href="/cdn-cgi/l/email-protection#5f373a3333301f32363b3e3b3e34713c3032" class="contact-email"><span class="__cf_email__" data-cfemail="ff979a939390bf92969b9e9b9e94d19c9092">[email&#160;protected]</span></a>
+
+      <div class="contact-socials">
+        <a href="#" class="contact-social-link">
+          <span>Instagram</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+        <a href="#" class="contact-social-link">
+          <span>Behance</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+        <a href="#" class="contact-social-link">
+          <span>X / Twitter</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+        <a href="#" class="contact-social-link">
+          <span>LinkedIn</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+      </div>
+
+      <div class="contact-cta-wrap">
+        <a href="/cdn-cgi/l/email-protection#69010c0505062904000d080d0802470a0604" class="contact-cta">
+          Start a Project
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="contact-footer">
+    <span class="contact-copy">© 2025 Midadak. All rights reserved.</span>
+    <span class="contact-copy">Aseer, Saudi Arabia</span>
+  </div>
+
+</section>
+
+</main>
+
+<script src="theme.js"></script>
+<script src="transitions.js"></script>
+<script src="midadak.js"></script>
+
+</body>
